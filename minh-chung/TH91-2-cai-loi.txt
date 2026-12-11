@@ -1,0 +1,62 @@
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ XepLoaiTest ✔
+│  │  ├─ quyDoiTaiCacBien(double, String) ✔
+│  │  │  ├─ [1] 0.0, F ✔
+│  │  │  ├─ [2] 3.9, F ✔
+│  │  │  ├─ [3] 4.0, D ✔
+│  │  │  ├─ [4] 5.4, D ✔
+│  │  │  ├─ [5] 5.5, C ✔
+│  │  │  ├─ [6] 6.9, C ✔
+│  │  │  ├─ [7] 7.0, B ✔
+│  │  │  ├─ [8] 8.4, B ✔
+│  │  │  ├─ [9] 8.5, A ✘ expected: <A> but was: <B>
+│  │  │  └─ [10] 10.0, A ✔
+│  │  └─ diemKhongHopLe(double) ✔
+│  │     ├─ [1] -0.1 ✔
+│  │     ├─ [2] 10.1 ✔
+│  │     ├─ [3] -3.0 ✔
+│  │     ├─ [4] 12.0 ✔
+│  │     └─ [5] NaN ✔
+│  └─ DangKyServiceTest ✔
+│     └─ bien25(int, int, boolean) ✔
+│        ├─ [1] 21, 3, true 10859 ms ✔
+│        ├─ [2] 22, 3, true ✔
+│        └─ [3] 23, 3, false ✔
+└─ JUnit Vintage ✔
+
+Failures (1):
+  JUnit Jupiter:XepLoaiTest:quyDoiTaiCacBien(double, String):[9] 8.5, A
+    MethodSource [className = 'edu.hcmue.edureg.XepLoaiTest', methodName = 'quyDoiTaiCacBien', methodParameterTypes = 'double, java.lang.String']
+    => org.opentest4j.AssertionFailedError: expected: <A> but was: <B>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+       edu.hcmue.edureg.XepLoaiTest.quyDoiTaiCacBien(XepLoaiTest.java:13)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+       java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+       [...]
+
+Test run finished after 11000 ms
+[         8 containers found      ]
+[         0 containers skipped    ]
+[         8 containers started    ]
+[         0 containers aborted    ]
+[         8 containers successful ]
+[         0 containers failed     ]
+[        18 tests found           ]
+[         0 tests skipped         ]
+[        18 tests started         ]
+[         0 tests aborted         ]
+[        17 tests successful      ]
+[         1 tests failed          ]
+

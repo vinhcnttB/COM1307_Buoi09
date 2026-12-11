@@ -1,0 +1,60 @@
+  EduReg.Core -> /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Core/bin/Debug/net8.0/EduReg.Core.dll
+  EduReg.Tests -> /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll
+Test run for /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+NUnit Adapter 4.6.0.0: Test execution started
+Running all tests in /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll
+   NUnit3TestExecutor discovered 44 of 44 NUnit test cases using Current Discovery mode, Non-Explicit run
+  Passed KhacDoDai_NemArgumentException [5 ms]
+  Passed KhongPhanTu [4 ms]
+  Passed MotPhanTu [< 1 ms]
+  Passed HaiPhanTu [< 1 ms]
+  Passed NhieuPhanTu [< 1 ms]
+  Passed LamTronHaiChuSo [< 1 ms]
+  Passed TinhTheoR06(1,False,'N',500000) [< 1 ms]
+  Passed TinhTheoR06(1,True,'N',600000) [< 1 ms]
+  Passed TinhTheoR06(2,False,'A',0) [< 1 ms]
+  Passed TinhTheoR06(2,True,'B',600000) [< 1 ms]
+  Passed TinhTheoR06(2,False,'C',700000) [< 1 ms]
+  Passed TinhTheoR06(2,True,'C',840000) [< 1 ms]
+  Passed TuChoiTinChiKhongDuong(0) [< 1 ms]
+  Passed TuChoiTinChiKhongDuong(-1) [< 1 ms]
+  Passed HP01_LyThuyet [< 1 ms]
+  Passed HP02_ThucHanh [< 1 ms]
+  Passed HP03_DienA [< 1 ms]
+  Passed HP04_DienB [< 1 ms]
+  Passed HP05_ThucHanh_DienC_Giam30 [< 1 ms]
+  Passed HP06_BienDuoi [< 1 ms]
+  Passed HP07_ThucHanh_DienA [< 1 ms]
+  Passed HP10_MaVietThuong [< 1 ms]
+  Passed CSV01 [< 1 ms]
+  Passed CSV02 [< 1 ms]
+  Passed CSV03 [< 1 ms]
+  Passed CSV04 [< 1 ms]
+  Passed CSV05 [< 1 ms]
+  Passed CSV06 [< 1 ms]
+  Passed CSV07 [< 1 ms]
+  Passed CSV08 [< 1 ms]
+  Passed CSV09 [< 1 ms]
+  Passed CSV10 [< 1 ms]
+  Passed CSV11 [< 1 ms]
+  Passed CSV12 [< 1 ms]
+  Passed CSV13 [< 1 ms]
+  Passed CSV14 [< 1 ms]
+NUnit Adapter 4.6.0.0: Test execution complete
+  Passed CSV15 [< 1 ms]
+  Passed CSV16 [< 1 ms]
+  Passed CSV17 [< 1 ms]
+  Passed CSV18 [< 1 ms]
+  Passed CSV19 [< 1 ms]
+  Passed CSV20 [< 1 ms]
+  Passed HP08_KhongTinChi [< 1 ms]
+  Passed HP09_TinChiAm [< 1 ms]
+
+Test Run Successful.
+Total tests: 44
+     Passed: 44
+ Total time: 0.6994 Seconds

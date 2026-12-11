@@ -1,0 +1,22 @@
+  EduReg.Core -> /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Core/bin/Debug/net8.0/EduReg.Core.dll
+  EduReg.Tests -> /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll
+Test run for /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+NUnit Adapter 4.6.0.0: Test execution started
+Running selected tests in /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll
+   NUnit3TestExecutor discovered 6 of 6 NUnit test cases using Current Discovery mode, Non-Explicit run
+NUnit Adapter 4.6.0.0: Test execution complete
+  Passed KhacDoDai_NemArgumentException [6 ms]
+  Passed KhongPhanTu [6 ms]
+  Passed MotPhanTu [< 1 ms]
+  Passed HaiPhanTu [< 1 ms]
+  Passed NhieuPhanTu [< 1 ms]
+  Passed LamTronHaiChuSo [< 1 ms]
+
+Test Run Successful.
+Total tests: 6
+     Passed: 6
+ Total time: 0.7110 Seconds

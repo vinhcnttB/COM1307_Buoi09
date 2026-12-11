@@ -1,0 +1,29 @@
+  EduReg.Core -> /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Core/bin/Debug/net8.0/EduReg.Core.dll
+  EduReg.Tests -> /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll
+Test run for /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+NUnit Adapter 4.6.0.0: Test execution started
+Running selected tests in /workspace/scratch/48cbab324d86/work/EduReg/dotnet/EduReg.Tests/bin/Debug/net8.0/EduReg.Tests.dll
+   NUnit3TestExecutor discovered 10 of 10 NUnit test cases using Current Discovery mode, Non-Explicit run
+  Passed HP01_LyThuyet [8 ms]
+  Passed HP02_ThucHanh [< 1 ms]
+  Passed HP03_DienA [< 1 ms]
+  Passed HP04_DienB [< 1 ms]
+  Passed HP05_ThucHanh_DienC_Giam30 [< 1 ms]
+  Passed HP06_BienDuoi [< 1 ms]
+  Passed HP07_ThucHanh_DienA [< 1 ms]
+  Passed HP10_MaVietThuong [< 1 ms]
+  Passed HP08_KhongTinChi [3 ms]
+NUnit Adapter 4.6.0.0: Test execution complete
+  Passed HP09_TinChiAm [< 1 ms]
+
+Test Run Successful.
+Total tests: 10
+     Passed: 10
+ Total time: 1.2377 Seconds
+
+Attachments:
+  /tmp/b09-hp/c8759070-5688-4e65-b4f6-88da7eb4858c/coverage.cobertura.xml
